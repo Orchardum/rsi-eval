@@ -1,7 +1,9 @@
 # rsi-eval
 
 Computational companion to **Can a Discovery Improve the Next Improver?**  
-William Xu · Orchardum
+William Xu · Orchardum · December 2026
+
+**[Read the preprint](paper/Orchardum-Paper-005-Preprint.pdf)** · [Download PDF](https://github.com/Orchardum/rsi-eval/raw/refs/heads/main/paper/Orchardum-Paper-005-Preprint.pdf) (45 pages)
 
 In Study O, two teaching rules pass exactly the same 44 of 48 joint tests. In the paired terminal scores, the full rule wins 23 times and loses 25. What can a reader infer if the pairings are lost? This repository reconstructs that comparison, enumerates possible changes in the verdict, and checks two finite models of inquiry when the underlying law is unknown.
 
@@ -88,4 +90,4 @@ AI assistants contributed to the experimental design, implementation, analysis, 
 
 For the calculations, use [CITATION.cff](CITATION.cff). For the research, cite William Xu, *Can a Discovery Improve the Next Improver?*, Orchardum (2026).
 
-Software and documentation are provided under the [MIT license](LICENSE). The numerical files in `data/` and `expected/` have separate [CC BY 4.0 terms](data/LICENSE.md). The manuscript and third-party font files are outside the package.
+Software and documentation are provided under the [MIT license](LICENSE). The numerical files in `data/` and `expected/` have separate [CC BY 4.0 terms](data/LICENSE.md). Neither license applies to the preprint. The repository does not include standalone font files.
